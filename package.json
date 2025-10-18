@@ -1,0 +1,23 @@
+{
+  "name": "merge-array-with-unit-test",
+  "version": "1.0.0",
+  "description": "## Prerequisites - Node.js 18 or later - npm 9 or later",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.8.1",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
