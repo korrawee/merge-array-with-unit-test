@@ -8,10 +8,10 @@
 ```bash
 npm install
 ```
-
-## Build
+## Execute Demo
+Run an example merge:
 ```bash
-npm run build
+npm run demo
 ```
 
 ## Test
